@@ -1,0 +1,17 @@
+{
+  "name": "rankbench",
+  "owner": {
+    "name": "Rankbench",
+    "url": "https://rankbench.io"
+  },
+  "description": "Free SEO skills from Rankbench for Claude Code.",
+  "plugins": [
+    {
+      "name": "seo-skills",
+      "source": "./",
+      "description": "Eight free SEO skills: Search Console quick wins, search intent, titles, internal links, dead links, a weekly check and AI visibility.",
+      "version": "1.0.0",
+      "homepage": "https://rankbench.io/skills"
+    }
+  ]
+}

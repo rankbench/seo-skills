@@ -1,0 +1,10 @@
+{
+  "name": "seo-skills",
+  "description": "Eight free SEO skills: Search Console quick wins, search intent, titles, internal links, dead links, a weekly check and AI visibility.",
+  "version": "1.0.0",
+  "author": { "name": "Rankbench", "url": "https://rankbench.io" },
+  "homepage": "https://rankbench.io/skills",
+  "repository": "https://github.com/rankbench/seo-skills",
+  "license": "MIT",
+  "keywords": ["seo", "search-console", "internal-links", "ai-visibility"]
+}
